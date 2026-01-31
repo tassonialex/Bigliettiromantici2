@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Romantici</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Password Screen -->
+    <div id="passwordScreen" class="password-screen">
+        <div class="password-container">
+            <h1>Ticket Romantici</h1>
+            <p>Inserisci la password per accedere</p>
+            <input type="password" id="passwordInput" placeholder="Password" autocomplete="off">
+            <button id="loginBtn" class="btn-primary">Accedi</button>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="main-content hidden">
+        <header>
+            <h1>🎫 Ticket Romantici</h1>
+            <p class="subtitle">La tua collezione di biglietti speciali</p>
+        </header>
+
+        <div class="tickets-container" id="ticketsContainer">
+            <!-- Tickets will be dynamically generated here -->
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <img id="modalImage" src="" alt="Ticket ingrandito">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
